@@ -20,4 +20,12 @@ MP3 player inside (KT403A based) ESP8266 and ESP32 based Nabaztag is fully funct
 Nabby-tiny is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version. Nabby-tiny is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details. You should have received a copy of the GNU General Public License along with Nabby-tiny. If not, see https://www.gnu.org/licenses/.
 
 ![Nabby in operation](https://github.com/rkbose/Nabby-tiny/blob/master/Fotos/Nabby%20video.gif)
+![](https://github.com/rkbose/Nabby-tiny/blob/master/Fotos/20200328_201333.jpg)
+![](https://github.com/rkbose/Nabby-tiny/blob/master/Fotos/20200607_145714.jpg)
+![](https://github.com/rkbose/Nabby-tiny/blob/master/Fotos/20200607_202631.jpg)
+![](https://github.com/rkbose/Nabby-tiny/blob/master/Fotos/20200607_202715.jpg)
+
+
+
+
 
