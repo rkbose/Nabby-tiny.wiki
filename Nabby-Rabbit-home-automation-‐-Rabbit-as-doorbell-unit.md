@@ -1,4 +1,5 @@
-Nabaztag-messenger Nabby - Nabaztag rabbit messagenger Project created by Raj Bose, July 2020
+# Nabaztag-messenger Nabby - Nabaztag rabbit messenger Project
+ ### created by Raj Bose, July 2020
 
 This project was created to convert an old non functioning NABAZTAG rabbit into a messaging system connected on Wifi. Features are:
 
@@ -12,7 +13,7 @@ MP3 player inside (KT403A based) ESP8266 and ESP32 based Nabaztag is fully funct
 > * Doorbell unit searching for all mDNS Nabby services called 'Nabby'
 > * communication between doorbell and Nabby via UDP
 > * Nabby contains command language
-> * From PC or mobile, via UDP Nabby can be commanded using commandlanguage
+> * From PC or mobile, via UDP Nabby can be commanded using a command language via a parser class
 > * For debugging Nabby can be commanded via command language vis serial (connected via USB)
 > * Commands support: ear control, LED control, MP3 player control, version readout etc.
 > * The repository contains electronic schematic diagrams of Nabby and of the doorbell unit.
