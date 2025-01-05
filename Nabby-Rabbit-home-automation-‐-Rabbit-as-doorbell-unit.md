@@ -29,7 +29,6 @@ Nabby-tiny is free software: you can redistribute it and/or modify it under the 
 ![](https://github.com/rkbose/Nabby-tiny/blob/master/Fotos/20200607_145714.jpg)
 ![](https://github.com/rkbose/Nabby-tiny/blob/master/Fotos/20200607_202631.jpg)
 ![](https://github.com/rkbose/Nabby-tiny/blob/master/Fotos/20200607_202715.jpg)
-![](https://github.com/rkbose/Nabby-tiny/blob/master/Fotos/20191208_150559_small.jpg)
 ![Doorbell unit](https://github.com/rkbose/Nabby-tiny/blob/master/Fotos/IMG_9257.png)
 ![doorbell unit](https://github.com/rkbose/Nabby-tiny/blob/master/Fotos/Doorbell%20tiny%20-1736084942525.gif)
 
