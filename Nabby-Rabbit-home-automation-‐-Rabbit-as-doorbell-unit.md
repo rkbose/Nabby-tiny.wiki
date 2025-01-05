@@ -1,4 +1,5 @@
-# Nabaztag-messenger Nabby - Nabaztag rabbit messenger Project
+# Nabaztag-messenger Nabby 
+- Nabaztag rabbit based messenger Project
  ### created by Raj Bose, July 2020
 
 This project was created to convert an old non functioning NABAZTAG rabbit into a messaging system connected on Wifi. Features are:
