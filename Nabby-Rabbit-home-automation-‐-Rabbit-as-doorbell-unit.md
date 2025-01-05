@@ -2,7 +2,7 @@
 ## a Nabaztag rabbit based messenger Project
 ### created by Raj Bose, July 2020
 
-This project was created to convert an old non functioning NABAZTAG rabbit into a messaging system connected on Wifi. Main funtion is a wifi connected doorbell unit. The Nabbaztag is nicknamed "Nabby". It is an ESP32 based project. The repo '[Nabby repo](https://github.com/rkbose/Nabby-tiny-doorbell/wiki)' contains the doorbell unit design which is connected to the doorbell. The repo xxx contains an Android app design which can be used as remote control for Nabby.
+This project was created to convert an old non functioning NABAZTAG rabbit into a messaging system connected on Wifi. Main funtion is a wifi connected doorbell unit. The Nabbaztag is nicknamed "Nabby". It is an ESP32 based project. The repo '[Nabby repo](https://github.com/rkbose/Nabby-tiny-doorbell/wiki)' contains the doorbell unit design which is connected to the doorbell. The repo [Nabby android app remote control](https://github.com/rkbose/Nabby-ABI/wiki) contains an Android app design which can be used as remote control for Nabby.
 
 Nabby is fully functional with following features:
 > * mDNS (multicast) based service discovery on WiFi
